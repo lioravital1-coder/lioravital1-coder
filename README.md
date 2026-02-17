@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi there 👋
 
-<!--
-**lioravital1-coder/lioravital1-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a third-year student in **Electrical Engineering & Computer Science** with a passion for bridging the gap between hardware and software. Here are a few things about me:
 
-Here are some ideas to get you started:
+* 🔭 I’m currently studying at **The Hebrew University of Jerusalem**.
+* 🌱 I’m currently learning and improving my skills in **Signal Processing, Python (ML), and Cryptograghy**.
+* 🤖 I’m interested in **Algorithmic Development, AI Agents, and Chip Verification**.
+* 💼 I’m looking forward to **Internships & Student Positions** in Tech or Hardware.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Connect with me
+
+* 📫 Email: **285lior@gmail.com**
+* 💼 LinkedIn: **https://www.linkedin.com/in/lior-avital-83a7b834/**
+
+Feel free to reach out if you'd like to collaborate on a project or just have a chat!
